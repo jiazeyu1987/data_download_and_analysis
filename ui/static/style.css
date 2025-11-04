@@ -1,0 +1,11 @@
+body { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, 'Noto Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif; background: #f6f7f9; color: #222; }
+.wrap { max-width: 880px; margin: 24px auto; padding: 0 12px; }
+.card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 16px; }
+label { display: block; margin: 6px 0; font-weight: 600; }
+textarea, input[type=text], input[type=number], input[type=password], input[type=email] { width: 100%; padding: 8px 10px; border: 1px solid #dcdfe6; border-radius: 6px; box-sizing: border-box; }
+.row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 8px 0; align-items: end; }
+button { background: #07c160; color: #fff; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+button:hover { background: #06ad55; }
+details { margin-top: 10px; }
+summary { cursor: pointer; }
+input.src { margin-right: 6px; }
